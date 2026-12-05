@@ -1,5 +1,7 @@
 # shipping-zone-analyzer-js
 
+[![ci](https://github.com/andrew-myers-collab/shipping-zone-analyzer-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/shipping-zone-analyzer-js/actions/workflows/ci.yml)
+
 Carrier invoices show zone, weight, and surcharges for each parcel, and errors or waste hide in thousands of lines. This tool recomputes zone, billed weight, and surcharges from a rules file. It flags the lines that disagree and reports spend by zone, service mix, and surcharge type. It compares data with your rules. It does not tell you what a carrier owes. This is a JavaScript port of `shipping-zone-analyzer` (Python), with the same rules and the same results on the same data.
 
 ## Quick start
