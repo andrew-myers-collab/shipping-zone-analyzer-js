@@ -1,0 +1,8 @@
+ZONE001  1   impact $0.00
+WT001    1   impact $0.00
+
+First 3 tracking numbers per rule
+ZONE001  DEMO,5001
+WT001    DEMO "5002"
+
+2 findings

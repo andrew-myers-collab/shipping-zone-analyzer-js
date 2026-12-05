@@ -1,0 +1,24 @@
+ZONE001  1   impact $0.00
+WT001    1   impact $0.00
+WT002    1   impact $0.00
+SUR001   2   impact $7.75
+SUR002   3   impact -$25.75
+SUR003   4   impact $2.19
+SUR004   4   impact $18.08
+DUP001   1   impact $13.22
+SVC001   1   impact $0.00
+SVC002   1   impact $0.00
+
+First 3 tracking numbers per rule
+ZONE001  DEMO-2001
+WT001    DEMO-2002
+WT002    DEMO-2003
+SUR001   DEMO-2004, DEMO-2013
+SUR002   DEMO-2005, DEMO-2010, DEMO-2012
+SUR003   DEMO-2006, DEMO-2010, DEMO-2012
+SUR004   DEMO-2007, DEMO-2010, DEMO-2012
+DUP001   DEMO-2001
+SVC001   DEMO-2008
+SVC002   DEMO-2009
+
+19 findings

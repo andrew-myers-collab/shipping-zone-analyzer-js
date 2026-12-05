@@ -1,0 +1,20 @@
+tracking,rule,message,impact_usd
+DEMO-2001,ZONE001,"billed zone 9, computed 4",0.00
+DEMO-2002,WT001,"billed 10 lb, expected 13 (under-billed)",0.00
+DEMO-2003,WT002,"billed 20 lb, expected 13 (over-billed)",0.00
+DEMO-2004,SUR001,residential 4.50 billed with no trigger,4.50
+DEMO-2005,SUR002,"residential trigger present, charge is 0",-4.50
+DEMO-2006,SUR003,"fuel billed 1.45, computed 1.42",0.03
+DEMO-2007,SUR004,"total billed 13.30, sum of parts 13.22",0.08
+DEMO-2008,SVC001,EXPRESS2 in zone 2: ground takes 1 day(s),0.00
+DEMO-2009,SVC002,"promised 3 day(s), took 9",0.00
+DEMO-2010,SUR002,"DAS trigger present, charge is 0",-3.25
+DEMO-2010,SUR003,"fuel billed 1.81, computed 1.42",0.39
+DEMO-2010,SUR004,"total billed 16.86, sum of parts 13.61",3.25
+DEMO-2012,SUR002,"additional handling trigger present, charge is 0",-18.00
+DEMO-2012,SUR003,"fuel billed 3.58, computed 1.42",2.16
+DEMO-2012,SUR004,"total billed 33.38, sum of parts 15.38",18.00
+DEMO-2013,SUR001,DAS 3.25 billed with no trigger,3.25
+DEMO-2013,SUR003,"fuel billed 1.42, computed 1.81",-0.39
+DEMO-2013,SUR004,"total billed 13.22, sum of parts 16.47",-3.25
+DEMO-2001,DUP001,tracking number seen earlier in the file,13.22

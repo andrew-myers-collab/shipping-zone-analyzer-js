@@ -1,0 +1,3 @@
+tracking,rule,message,impact_usd
+"DEMO,5001",ZONE001,"billed zone 9, computed 4",0.00
+"DEMO ""5002""",WT001,"billed 10 lb, expected 13 (under-billed)",0.00

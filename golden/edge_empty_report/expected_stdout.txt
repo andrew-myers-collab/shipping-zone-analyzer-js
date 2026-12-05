@@ -1,0 +1,35 @@
+Zones
+zone  shipments  share_pct  avg_billed_lb  avg_total_usd  usd_per_billed_lb  zone_mismatches
+2             0        0.0           0.00           0.00               0.00                0
+3             0        0.0           0.00           0.00               0.00                0
+4             0        0.0           0.00           0.00               0.00                0
+5             0        0.0           0.00           0.00               0.00                0
+6             0        0.0           0.00           0.00               0.00                0
+7             0        0.0           0.00           0.00               0.00                0
+8             0        0.0           0.00           0.00               0.00                0
+9             0        0.0           0.00           0.00               0.00                0
+
+Service mix
+service    shipments  share_pct  spend_usd  spend_share_pct  avg_total_usd
+GROUND             0        0.0       0.00              0.0           0.00
+EXPRESS2           0        0.0       0.00              0.0           0.00
+OVERNIGHT          0        0.0       0.00              0.0           0.00
+
+Zone by service (shipments)
+zone  GROUND  EXPRESS2  OVERNIGHT
+2          0         0          0
+3          0         0          0
+4          0         0          0
+5          0         0          0
+6          0         0          0
+7          0         0          0
+8          0         0          0
+9          0         0          0
+
+Surcharges
+type                 lines  spend_usd  pct_of_base_spend
+fuel                     0       0.00               0.00
+residential              0       0.00               0.00
+DAS                      0       0.00               0.00
+additional handling      0       0.00               0.00
+other                    0       0.00               0.00

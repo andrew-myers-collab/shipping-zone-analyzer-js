@@ -1,0 +1,38 @@
+tracking,rule,message,impact_usd
+T0000008,SVC001,OVERNIGHT in zone 2: ground takes 1 day(s),0.00
+T0000009,SUR004,"total billed 31.44, sum of parts 30.69",0.75
+T0000014,SUR001,residential 4.50 billed with no trigger,4.50
+T0000001,DUP001,tracking number seen earlier in the file,56.00
+T0000062,SVC001,EXPRESS2 in zone 3: ground takes 2 day(s),0.00
+T0000065,SUR002,"residential trigger present, charge is 0",-4.50
+T0000069,WT001,"billed 16 lb, expected 17 (under-billed)",0.00
+T0000084,SVC001,EXPRESS2 in zone 2: ground takes 1 day(s),0.00
+T0000088,SVC002,"promised 6 day(s), took 7",0.00
+T0000106,SUR004,"total billed 33.62, sum of parts 32.87",0.75
+T0000158,ZONE001,"billed zone 7, computed 6",0.00
+T0000206,SVC001,EXPRESS2 in zone 3: ground takes 2 day(s),0.00
+T0000244,WT001,"billed 34 lb, expected 35 (under-billed)",0.00
+T0000255,SUR002,"residential trigger present, charge is 0",-4.50
+T0000278,SUR003,"fuel billed 10.85, computed 9.35",1.50
+T0000285,SVC002,"promised 4 day(s), took 5",0.00
+T0000286,DUP001,tracking number seen earlier in the file,46.03
+T0000318,WT002,"billed 38 lb, expected 36 (over-billed)",0.00
+T0000340,SUR003,"fuel billed 4.42, computed 2.92",1.50
+T0000342,SUR003,"fuel billed 3.79, computed 2.29",1.50
+T0000350,WT002,"billed 47 lb, expected 45 (over-billed)",0.00
+T0000362,ZONE001,"billed zone 5, computed 4",0.00
+T0000376,WT002,"billed 43 lb, expected 41 (over-billed)",0.00
+T0000378,SVC002,"promised 6 day(s), took 7",0.00
+T0000380,SVC001,OVERNIGHT in zone 2: ground takes 1 day(s),0.00
+T0000384,SUR001,residential 4.50 billed with no trigger,4.50
+T0000411,SUR001,residential 4.50 billed with no trigger,4.50
+T0000425,SUR002,"residential trigger present, charge is 0",-4.50
+T0000453,ZONE001,"billed zone 7, computed 6",0.00
+T0000487,WT001,"billed 44 lb, expected 45 (under-billed)",0.00
+T0000497,SVC002,"promised 4 day(s), took 5",0.00
+T0000535,SUR002,"residential trigger present, charge is 0",-4.50
+T0000553,ZONE001,"billed zone 4, computed 3",0.00
+T0000567,SUR001,residential 4.50 billed with no trigger,4.50
+T0000572,SVC001,EXPRESS2 in zone 2: ground takes 1 day(s),0.00
+T0000579,SUR002,"residential trigger present, charge is 0",-4.50
+T0000593,SUR001,residential 4.50 billed with no trigger,4.50

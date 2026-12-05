@@ -1,0 +1,11 @@
+{
+  "args": [
+    "report",
+    "@case/shipments.csv",
+    "--rates",
+    "@samples/rates.json",
+    "--centroids",
+    "@samples/centroids.csv"
+  ],
+  "exit": 0
+}

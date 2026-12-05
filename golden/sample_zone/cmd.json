@@ -1,0 +1,12 @@
+{
+  "args": [
+    "zone",
+    "H00",
+    "D04",
+    "--rates",
+    "@samples/rates.json",
+    "--centroids",
+    "@samples/centroids.csv"
+  ],
+  "exit": 0
+}

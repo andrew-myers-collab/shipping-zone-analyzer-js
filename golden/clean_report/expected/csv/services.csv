@@ -1,0 +1,14 @@
+service,shipments,share_pct,spend_usd,spend_share_pct,avg_total_usd
+GROUND,4,66.7,110.56,80.7,27.64
+EXPRESS2,1,16.7,13.22,9.7,13.22
+OVERNIGHT,1,16.6,13.22,9.6,13.22
+
+zone,GROUND,EXPRESS2,OVERNIGHT
+2,1,0,0
+3,0,0,0
+4,1,0,0
+5,1,0,0
+6,0,0,0
+7,0,0,0
+8,1,0,0
+9,0,1,1

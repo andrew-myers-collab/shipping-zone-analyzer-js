@@ -1,0 +1,4 @@
+tracking,ship_date,service,origin,dest,weight_lb,length_in,width_in,height_in,residential,billed_weight_lb,billed_zone,base_usd,fuel_usd,residential_usd,das_usd,addl_handling_usd,other_usd,total_usd,transit_days
+DEMO-1001,2026-10-05,FAST,H00,D04,12.4,14,10,8,N,13,4,11.80,1.42,0.00,0.00,0.00,0.00,13.22,3
+DEMO-1002,2026-10-05,GROUND,H00,D02,3.2,9,6,4,Y,4,2,11.80,1.96,4.5,0.00,0.00,0.00,18.26,1
+DEMO-1003,2026-10-05,EXPRESS2,H00,D09,20,20,12,10,N,20,9,11.80,1.42,0.00,0.00,0.00,0.00,13.22,2
